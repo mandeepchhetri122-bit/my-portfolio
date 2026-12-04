@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+    background-color: #1a1a2e;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.hero{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    flex-direction: column;
+}
+.vinyl{
+    width: 250px;
+    height: 250px;
+    background-color: black;
+    border: 10px solid #333;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: spin 5s linear infinite;
+}
+.photo{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 4px solid orange;
+}
+@keyframes spin{
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+}
+.button{
+    background-color: orange;
+    color: black;
+    padding: 10px 25px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+.button:hover {
+    background-color: white;
+}
+.section{
+    max-width: 700px;
+    padding: 50px 20px;
+}
+.pitch{
+    background-color: green;
+    border: 3px solid white;
+    padding: 40px;
+    display: flex; 
+    justify-content: space-around;
+}
+.player{
+    width: 60px;
+    height: 60px;
+    background-color:red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.player:hover {
+    background-color: yellow;
+    color: black;
+}
+li{
+    background-color: #16213e;
+    padding: 12px;
+    margin-bottom: 10px;
+    list-style: none;
+    border-radius: 8px;
+}
+li:hover{
+    background-color: orange;
+    color:black;
+}
+.nature{
+    background-color: skyblue;
+    padding: 30px;
+    border-radius: 10px;
+    color: black;
+}
+.sun{
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    border-radius: 50%;
+   margin-bottom: 20px;
+}
+.nature span{
+    background-color: white;
+    padding: 6px 14px;
+    margin-right: 8px;
+    border-radius: 15px;
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+#contact{
+    margin: 0;
+}
